@@ -1,68 +1,96 @@
 /* =========================================================
-   Aarav Sharma — Portfolio interactions
+   Dimuth Neranjana+ — Portfolio interactions
    ========================================================= */
 
 /* ---------- Data ---------- */
 const SKILLS = [
-  { icon: "code-2", title: "Programming", items: [
-    { name: "Python", level: 92 }, { name: "R", level: 74 }, { name: "SQL", level: 88 },
+  { icon: "code-2",image: "images.jpg", title: "Programming", items: [
+    { name: "Python", level: 80 }, { name: "Java", level: 74 },  {name: "html" , level: 90}, { name: "CSS" , level: 88}
   ]},
-  { icon: "database", title: "Data Analysis", items: [
-    { name: "Pandas", level: 90 }, { name: "NumPy", level: 86 }, { name: "Excel", level: 80 },
+  { icon: "database",image: "images.png", title: "Data Base", items: [
+    { name: "MY SQL", level: 70 },
   ]},
-  { icon: "bar-chart-3", title: "Visualization", items: [
-    { name: "Power BI", level: 85 }, { name: "Tableau", level: 78 }, { name: "Matplotlib / Seaborn", level: 88 },
+  { icon: "bar-chart-3", image: "hacker.jpg", title: "Ethical Hacking", items: [
+    { name: "Kali", level: 85 }, { name: "Metasploitable", level: 78 }, 
   ]},
-  { icon: "brain", title: "Machine Learning", items: [
-    { name: "Scikit-learn", level: 87 }, { name: "TensorFlow", level: 76 }, { name: "PyTorch", level: 70 },
-  ]},
-  { icon: "wrench", title: "Tools", items: [
-    { name: "Git & GitHub", level: 88 }, { name: "Jupyter", level: 92 }, { name: "VS Code", level: 90 },
-  ]},
-  { icon: "cpu", title: "MLOps", items: [
-    { name: "Docker", level: 68 }, { name: "FastAPI", level: 72 }, { name: "MLflow", level: 60 },
+  { icon: "wrench", image: "tool.png", title: "Tools", items: [
+    { name: "Git & GitHub", level: 88 }, {name: "MATLAB" , level: 68},{ name: "VS Code", level: 90 }, { name: "Sublimetext", level: 90 }
   ]},
 ];
 
 const PROJECTS = [
-  { title: "Customer Churn Prediction", desc: "Gradient-boosted classifier flagging at-risk telecom subscribers with 91% recall.", tech: ["Python","XGBoost","SHAP","FastAPI"], accent: "a1", icon: "activity" },
-  { title: "House Price Prediction",   desc: "Feature-engineered regression pipeline. Top 8% on Kaggle Ames dataset leaderboard.", tech: ["Pandas","Scikit-learn","Optuna"], accent: "a2", icon: "line-chart" },
-  { title: "Sales Dashboard Analytics",desc: "Retail KPI cockpit for 40+ stores. Cut manual reporting from 6h to 12min weekly.", tech: ["Power BI","SQL","DAX"], accent: "a3", icon: "bar-chart-3" },
-  { title: "Sentiment Analysis System",desc: "BERT-based sentiment classifier serving a live Twitter stream with 94% F1.", tech: ["PyTorch","HuggingFace","Kafka"], accent: "a4", icon: "brain" },
-  { title: "Movie Recommendation Engine", desc: "Hybrid CF + content model with a Streamlit UI. Serves recs in under 80ms.", tech: ["Python","Surprise","Streamlit"], accent: "a5", icon: "sparkles" },
-  { title: "AI Research Assistant",    desc: "RAG pipeline over 2k arxiv PDFs with citation-grounded answers.", tech: ["LangChain","Chroma","OpenAI"], accent: "a6", icon: "cpu" },
+  { title: "To-Do-List Devolopment", desc: "Devoloped a simple To-Do-List application using 'Tkinter'", tech: ["Python","Tkinter"], accent: "a1", icon: "activity", image: "Screenshot 2026-07-24 145413.png"},
+  { title: "Basice Python Calculater",   desc: "Devoloped a basice python calculater", tech: ["Python for loops","Python while loop"], accent: "a2", icon: "line-chart", image: "pycal.jpg" },
+  { title: "Hospital Management System",desc: "Devoloping a hospital management system for university project.", tech: ["java","MY SQL","Spring Boot"], accent: "a3", icon: "bar-chart-3", image: "HMS.webp" },
+  { title: "Tinkercad Project",desc: "A sensor system using arduno ", tech: ["Arduno"], accent: "a4", icon: "brain", image: "Screenshot 2026-07-24 145738.png" },
+  { title: "Research on 'Financial cybercrime and mitigation methods'",    desc: "An academic research on Financial cybercrime and mitigation methods", tech: ["Chroma","OpenAI"], accent: "a6", icon: "cpu", image: "cyber.jpg" },
 ];
 
 const EXPERIENCE = [
-  { role: "Data Analytics Intern", org: "Nova Retail Group", period: "May 2025 – Aug 2025", body: "Owned the SKU-level demand dashboard. Built anomaly alerts that surfaced $220k in shrinkage." },
-  { role: "Freelance ML Developer", org: "Independent", period: "2024 – Present", body: "Delivered churn, forecasting and NLP tooling for two SaaS startups. Shipped end to end." },
-  { role: "Undergraduate Research", org: "IIIT Data Systems Lab", period: "2024 – Present", body: "Working on interpretable tabular deep learning. First-author paper under review." },
+  { role: "To-Do-List Application Devolopment", org: "Application Devolopment", body: "An application for store and manage task to compleate them before deadline date using an a simple application" },
 ];
 
 const CERTS = [
   { name: "Google Data Analytics", org: "Coursera", year: "2024" },
-  { name: "IBM Data Science Pro",  org: "Coursera", year: "2024" },
-  { name: "ML Specialization",     org: "DeepLearning.AI", year: "2025" },
-  { name: "SQL for Data Science",  org: "UC Davis", year: "2023" },
-  { name: "TensorFlow Developer",  org: "Google", year: "2025" },
-  { name: "Kaggle Expert Tier",    org: "Kaggle", year: "2025" },
 ];
 
 const TESTIMONIALS = [
-  { name: "Dr. Meera Iyer", role: "Professor, IIIT", body: "Aarav approaches problems with rigor and creativity. Rare combination in an undergrad.", initials: "MI" },
-  { name: "Rohan Kapoor",   role: "Manager, Nova Retail", body: "Delivered a Power BI cockpit that changed how our stores make decisions daily.", initials: "RK" },
-  { name: "Ananya Verma",   role: "Team Lead, Kaggle", body: "Sharp intuition for feature engineering. His notebooks are consistently top-voted.", initials: "AV" },
+  { name: "Dr. Meera Iyer", role: "Professor, IIIT", body: "Succesfuly exploit windows 10,7 and metasploitable using kali by the guide of diploma lectures ", initials: "" },
 ];
 
 const BARS = [42, 55, 48, 62, 71, 58, 76, 83, 79, 88, 92, 96];
 const LINE = [24, 28, 26, 34, 40, 38, 45, 52, 49, 58, 66, 72];
 
 const TYPING_WORDS = [
-  "Machine Learning Enthusiast",
-  "AI Explorer",
-  "Data Storyteller",
-  "Kaggle Competitor",
+  "Vulnerability Scanning ",
+  "Malware Analysis",
+  "Threat Analysis",
+  "Pentesting",
+  "Web App Exploitation",
 ];
+
+// Chatbot functionality
+const chatToggleBtn = document.getElementById("chatToggleBtn");
+const chatBox = document.getElementById("chatBox");
+const chatCloseBtn = document.getElementById("chatCloseBtn");
+const chatSendBtn = document.getElementById("chatSendBtn");
+const chatInput = document.getElementById("chatInput");
+const chatMessages = document.getElementById("chatMessages");
+
+chatToggleBtn.addEventListener("click", () => chatBox.classList.toggle("hidden"));
+chatCloseBtn.addEventListener("click", () => chatBox.classList.add("hidden"));
+
+function sendMessage() {
+  const text = chatInput.value.trim();
+  if (!text) return;
+
+  // Add User Message
+  chatMessages.innerHTML += `<div class="msg user">${text}</div>`;
+  chatInput.value = "";
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+
+  // Simple automated reply rules
+  setTimeout(() => {
+    let reply = "Thanks for reaching out! You can also email me directly at dimuthneranjana079@gmail.com.";
+    const lower = text.toLowerCase();
+    
+    if (lower.includes("hello") || lower.includes("hi")) {
+      reply = "Hello! How can I help you regarding my portfolio or projects?";
+    } else if (lower.includes("project") || lower.includes("python")) {
+      reply = "You can check out my Python & Tkinter projects in the 'Selected Work' section above!";
+    } else if (lower.includes("contact") || lower.includes("hire")) {
+      reply = "Feel free to submit the contact form or send me an email!";
+    }
+
+    chatMessages.innerHTML += `<div class="msg bot">${reply}</div>`;
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+  }, 600);
+}
+
+chatSendBtn.addEventListener("click", sendMessage);
+chatInput.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") sendMessage();
+});
 
 /* ---------- Helpers ---------- */
 const $ = (s, el = document) => el.querySelector(s);
@@ -74,7 +102,11 @@ function renderSkills() {
   $("#skillsGrid").innerHTML = SKILLS.map((g) => `
     <div class="glass skill-card reveal">
       <div class="skill-head">
-        <span class="ico-badge">${iconHTML(g.icon)}</span>
+        <!-- We target the existing .ico-badge span -->
+        <span class="ico-badge">
+          <!-- Localized Change: We check if g.image exists, and put the <img> tag INSIDE the span -->
+          ${g.image ? `<img src="${g.image}" alt="${g.title}" class="badge-icon-img" />` : iconHTML(g.icon)}
+        </span>
         <h3>${g.title}</h3>
       </div>
       <div class="skill-list">
@@ -88,12 +120,11 @@ function renderSkills() {
     </div>
   `).join("");
 }
-
 function renderProjects() {
   $("#projectsGrid").innerHTML = PROJECTS.map((p) => `
     <article class="glass project reveal">
       <div class="project-cover ${p.accent}">
-        ${iconHTML(p.icon)}
+        ${p.image ? `<img src="${p.image}" alt="${p.title}" class="project-img" />` : iconHTML(p.icon)}
         <span class="project-tag">Case study</span>
       </div>
       <div class="project-body">
