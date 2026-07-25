@@ -1,6 +1,4 @@
-/* =========================================================
-   Dimuth Neranjana+ — Portfolio interactions
-   ========================================================= */
+/* Dimuth Neranjana+ — Portfolio interactions */
 
 /* ---------- Data ---------- */
 const SKILLS = [
