@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ========== SEO METADATA ========== -->
+  <title>Dimuth Neranjana – Cyber Security Undergraduate | Portfolio</title>
+  <meta name="description" content="Portfolio of Dimuth Neranjana, a Cyber Security undergraduate at SLTC Research University, Sri Lanka, focused on ethical hacking, networking and programming." />
+  <meta name="author" content="Dimuth Neranjana" />
+  <meta name="keywords" content="Dimuth Neranjana, Cyber Security, Ethical Hacking, SLTC Research University, Sri Lanka, Portfolio" />
+  <meta name="theme-color" content="#050B14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dimuth Neranjana – Cyber Security Undergraduate" />
+  <meta property="og:description" content="Cyber Security undergraduate at SLTC Research University, Sri Lanka. Ethical hacking, networking and programming." />
+
+  <!-- Fonts and icons (loaded from CDNs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Favicon: small inline "DN" icon, so no extra image file is needed -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050B14'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%2300BFFF'%3EDN%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Marks the page as script-enabled so scroll animations only hide content when JS can reveal it -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== ANIMATED BACKGROUND (particles + grid + glows) ========== -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__grid"></div>
+    <div class="bg__glow bg__glow--one"></div>
+    <div class="bg__glow bg__glow--two"></div>
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Dimuth Neranjana – home">Dimuth Neranjana <span>.</span></a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav-menu" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#education">Education</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home" data-nav="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow hero-in" style="--d:0s"><span class="dot"></span> Cyber Security · Sri Lanka</p>
+
+          <h1 class="hero__title hero-in" style="--d:.1s">
+            Hi, I'm <span class="gradient-text">Dimuth Neranjana.</span>
+          </h1>
+
+          <!-- Typing effect: the full sentence stays in aria-label for screen readers -->
+          <p class="hero__subtitle hero-in" style="--d:.2s"
+             aria-label="Cyber Security Undergraduate &amp; Aspiring Security Professional.">
+            <span id="typed" aria-hidden="true"></span><span class="cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__text hero-in" style="--d:.3s">
+            I'm passionate about cybersecurity and technology. I enjoy learning how systems work,
+            how they can be attacked, and above all how to defend them.
+          </p>
+
+          <div class="hero__actions hero-in" style="--d:.4s">
+            <a href="#projects" class="btn btn--primary"><i class="fa-solid fa-rocket" aria-hidden="true"></i> Explore My Work</a>
+            <a href="#contact" class="btn btn--outline"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact Me</a>
+            <!-- Replace assets/cv.pdf with your real CV -->
+            <a href="assets/cv.pdf" class="btn btn--ghost" download="Dimuth-Neranjana-CV.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+          </div>
+
+          <!-- Replace the href values with your real profile links -->
+          <ul class="socials hero-in" style="--d:.5s" aria-label="Social profiles">
+            <li><a href="https://github.com/DimuthNeranjana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/dimuth-neranjana-964163414" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+
+        <!-- Profile image: replace assets/profile.jpg with your own photo -->
+        <div class="hero__visual hero-in" style="--d:.3s">
+          <div class="profile">
+            <div class="profile__ring" aria-hidden="true"></div>
+            <div class="profile__ring profile__ring--dashed" aria-hidden="true"></div>
+            <div class="profile__photo">
+              <img src="assets/profile.jpg" alt="Portrait of Dimuth Neranjana" width="320" height="320"
+                   onerror="this.remove()" />
+              <span class="profile__fallback" aria-hidden="true">DN</span>
+            </div>
+            <span class="profile__chip profile__chip--a" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i> Security</span>
+            <span class="profile__chip profile__chip--b" aria-hidden="true"><i class="fa-solid fa-terminal"></i> Kali Linux</span>
+            <span class="profile__chip profile__chip--c" aria-hidden="true"><i class="fa-solid fa-network-wired"></i> Networking</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ========== ABOUT ME ========== -->
+    <section class="section section--alt" id="about" data-nav="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">01 // about</p>
+          <h2 class="section__title">About Me</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              Hi, I'm a Cybersecurity Undergraduate passionate about technology and digital security.
+            </p>
+            <p>
+              I'm continuously developing my skills in ethical hacking, network security, and programming
+              while exploring ways to protect systems and data from cyber threats. My goal is to become a
+              skilled cybersecurity professional and make the digital world a safer place.
+            </p>
+            <p>
+              I'm currently reading for a Bachelor of Science Honours in Cyber Security at SLTC Research
+              University, Sri Lanka. My interests cover ethical hacking, networking, programming,
+              information security and technology in general, and I like turning what I learn into
+              small, practical projects.
+            </p>
+          </div>
+
+          <ul class="about__facts">
+            <li class="fact reveal">
+              <i class="fa-solid fa-user-shield" aria-hidden="true"></i>
+              <div><span>Role</span><strong>Cyber Security Undergraduate</strong></div>
+            </li>
+            <li class="fact reveal">
+              <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+              <div><span>University</span><strong>SLTC Research University</strong></div>
+            </li>
+            <li class="fact reveal">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <div><span>Degree</span><strong>Bachelor of Science Honours in Cyber Security</strong></div>
+            </li>
+            <li class="fact reveal">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div><span>Country</span><strong>Sri Lanka</strong></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TECHNICAL SKILLS ========== -->
+    <section class="section" id="skills" data-nav="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">02 // skills</p>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__sub">Tools and topics I work with and keep learning.</p>
+        </header>
+
+        <!-- Category filter buttons -->
+        <div class="filters reveal" role="group" aria-label="Filter skills by category">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="programming" aria-pressed="false">Programming</button>
+          <button class="filter" type="button" data-filter="cybersecurity" aria-pressed="false">Cybersecurity</button>
+          <button class="filter" type="button" data-filter="networking" aria-pressed="false">Networking</button>
+          <button class="filter" type="button" data-filter="ethical-hacking" aria-pressed="false">Ethical Hacking</button>
+        </div>
+
+        <ul class="skills" id="skills-grid">
+          <li class="skill card reveal" data-category="programming">
+            <i class="skill__icon fa-brands fa-python" aria-hidden="true"></i>
+            <h3>Python</h3><span class="label">Programming</span>
+          </li>
+          <li class="skill card reveal" data-category="programming">
+            <i class="skill__icon fa-brands fa-java" aria-hidden="true"></i>
+            <h3>Java</h3><span class="label">Programming</span>
+          </li>
+          <li class="skill card reveal" data-category="programming">
+            <i class="skill__icon fa-brands fa-html5" aria-hidden="true"></i>
+            <h3>HTML &amp; CSS</h3><span class="label">Programming</span>
+          </li>
+          <li class="skill card reveal" data-category="programming">
+            <i class="skill__icon fa-brands fa-js" aria-hidden="true"></i>
+            <h3>JavaScript</h3><span class="label">Programming</span>
+          </li>
+          <li class="skill card reveal" data-category="programming">
+            <i class="skill__icon fa-solid fa-database" aria-hidden="true"></i>
+            <h3>SQL</h3><span class="label">Programming</span>
+          </li>
+          <li class="skill card reveal" data-category="cybersecurity">
+            <i class="skill__icon fa-brands fa-linux" aria-hidden="true"></i>
+            <h3>Kali Linux</h3><span class="label">Cybersecurity</span>
+          </li>
+          <li class="skill card reveal" data-category="networking">
+            <i class="skill__icon fa-solid fa-network-wired" aria-hidden="true"></i>
+            <h3>Computer Networking</h3><span class="label">Networking</span>
+          </li>
+          <li class="skill card reveal" data-category="ethical-hacking">
+            <i class="skill__icon fa-solid fa-user-secret" aria-hidden="true"></i>
+            <h3>Ethical Hacking</h3><span class="label">Ethical Hacking</span>
+          </li>
+          <li class="skill card reveal" data-category="cybersecurity">
+            <i class="skill__icon fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <h3>Cyber Security Fundamentals</h3><span class="label">Cybersecurity</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section section--alt" id="projects" data-nav="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">03 // projects</p>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__sub">A selection of things I've built while learning.</p>
+        </header>
+
+        <!-- Replace each GitHub href with the real repository link -->
+        <div class="projects">
+          <article class="project card reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+              <span class="project__num">01</span>
+            </div>
+            <h3>To-Do List Management System</h3>
+            <p>A desktop application for adding, updating and keeping track of everyday tasks through a simple graphical interface.</p>
+            <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+            <a class="btn btn--small" href="https://github.com/DimuthNeranjana/To-Do-List-Management-System" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-hospital" aria-hidden="true"></i>
+              <span class="project__num">02</span>
+            </div>
+            <h3>Hospital Management System</h3>
+            <p>A management system for organising hospital information such as patients, doctors and appointments.</p>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li></ul>
+            <a class="btn btn--small" href="https://github.com/DimuthNeranjana/Hospital-Management-System" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-database" aria-hidden="true"></i>
+              <span class="project__num">03</span>
+            </div>
+            <h3>Hospital Database Management</h3>
+            <p>A relational database design for hospital records, with tables, relationships and queries for storing and retrieving data.</p>
+            <ul class="tags"><li>SQL</li></ul>
+            <a class="btn btn--small" href="https://github.com/DimuthNeranjana/hospital-database-management" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <span class="project__num">04</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>This website: a responsive, animated portfolio built from scratch without any frameworks.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="btn btn--small" href="https://github.com/DimuthNeranjana/Portfolio" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION (TIMELINE) ========== -->
+    <section class="section" id="education" data-nav="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">04 // education</p>
+          <h2 class="section__title">Education</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card card">
+              <p class="timeline__date">Nov 2025 – Present <span class="badge">Still Reading</span></p>
+              <h3>Bachelor of Science Honours in Cyber Security</h3>
+              <p>SLTC Research University, Sri Lanka</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card card">
+              <p class="timeline__date">2025</p>
+              <h3>Diploma in Cyber Security and Ethical Hacking</h3>
+              <p>Science and Information Technology City Campus (SITC), Sri Lanka</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card card">
+              <p class="timeline__date">2023 (2024)</p>
+              <h3>GCE Advanced Level</h3>
+              <p>Mahinda Rajapaksha College, Homagama</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card card">
+              <p class="timeline__date">2020 (2021)</p>
+              <h3>GCE Ordinary Level</h3>
+              <p>Malabe Boys' Model School</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS & LEARNING ========== -->
+    <section class="section section--alt" id="certifications" data-nav="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">05 // learning</p>
+          <h2 class="section__title">Certifications &amp; Learning</h2>
+          <p class="section__sub">Completed training, and space for what comes next.</p>
+        </header>
+
+        <div class="certs">
+          <article class="cert card reveal">
+            <a href="assets/diploma.jpg" target="_blank" rel="noopener noreferrer">
+            <img class="cert__photo" src="assets/diploma.jpg" alt="Diploma certificate" />
+            </a>
+
+            <i class="cert__icon fa-solid fa-award" aria-hidden="true"></i>
+            <span class="badge">Completed · 2025</span>
+            <h3>Diploma in Cyber Security and Ethical Hacking</h3>
+            <p>Science and Information Technology City Campus (SITC), Sri Lanka</p>
+          </article>
+
+          <!-- EDITABLE PLACEHOLDERS: replace the text below when you earn or start something new.
+               Delete a card if you do not need it. -->
+          <article class="cert cert--placeholder card reveal">
+            <i class="cert__icon fa-solid fa-plus" aria-hidden="true"></i>
+            <span class="badge badge--muted">Placeholder</span>
+            <h3>Future certification</h3>
+            <p>Add the certification name, the issuing organisation and the year here.</p>
+          </article>
+
+          <article class="cert cert--placeholder card reveal">
+            <i class="cert__icon fa-solid fa-plus" aria-hidden="true"></i>
+            <span class="badge badge--muted">Placeholder</span>
+            <h3>Technical training</h3>
+            <p>Add a course, lab series or training programme you are following here.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact" data-nav="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__tag">06 // contact</p>
+          <h2 class="section__title">Get In Touch</h2>
+          <p class="section__sub">Have a question or an opportunity? I'd be glad to hear from you.</p>
+        </header>
+
+        <div class="contact">
+          <!-- Replace the placeholders below with your real contact details -->
+          <ul class="contact__info reveal">
+            <li>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              <div><span>Email</span><a href="mailto:dimuthneranjana079@gmail.com">dimuthneranjana079@gmail.com</a></div>
+            </li>
+            <li>
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <div><span>GitHub</span><a href="https://github.com/DimuthNeranjana" target="_blank" rel="noopener noreferrer">github.com/DimuthNeranjana</a></div>
+            </li>
+            <li>
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/dimuth-neranjana-964163414" target="_blank" rel="noopener noreferrer">linkedin.com/in/dimuth-neranjana-964163414</a></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div><span>Location</span><strong>Sri Lanka</strong></div>
+            </li>
+          </ul>
+
+          <!-- novalidate: validation is handled in script.js -->
+          <form class="form card reveal" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" aria-describedby="name-error" />
+                <p class="field__error" id="name-error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" />
+                <p class="field__error" id="email-error" role="alert"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" aria-describedby="subject-error" />
+              <p class="field__error" id="subject-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." aria-describedby="message-error"></textarea>
+              <p class="field__error" id="message-error" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn--primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="logo" aria-label="Back to top">DN<span>.</span></a>
+        <p><strong>Dimuth Neranjana</strong><br />Cyber Security Undergraduate</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <ul class="socials" aria-label="Social profiles">
+        <li><a href="https://github.com/DimuthNeranjana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/dimuth-neranjana-964163414" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year"></span> Dimuth Neranjana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
